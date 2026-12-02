@@ -1,0 +1,20 @@
+[submodule "源码仓库/UF4DigitalPower"]
+	path = 源码仓库/UF4DigitalPower
+	url = https://github.com/tomjim-b/UF4DigitalPower.git
+	branch = main
+[submodule "源码仓库/UF4UpperPower"]
+	path = 源码仓库/UF4UpperPower
+	url = https://github.com/tomjim-b/UF4UpperPower.git
+	branch = UF4DP1_DEBUG
+[submodule "源码仓库/UF4COM"]
+	path = 源码仓库/UF4COM
+	url = https://github.com/tomjim-b/UF4COM.git
+	branch = UF4COM_V5
+[submodule "源码仓库/UF4DAPLINK"]
+	path = 源码仓库/UF4DAPLINK
+	url = https://github.com/tomjim-b/UF4DAPLINK.git
+	branch = F401
+[submodule "源码仓库/F4CP"]
+	path = 源码仓库/F4CP
+	url = https://github.com/tomjim-b/F4CP.git
+	branch = F4CP_release
